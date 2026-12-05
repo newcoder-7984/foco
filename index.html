@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Foco</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Foco">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#00463c">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#00463c;color:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:96px;height:96px;border-radius:22px}
+h1{font-size:28px;margin:16px 0 8px}
+p{color:#cfe0d6;max-width:320px;margin:8px auto}
+a{display:inline-block;margin-top:16px;background:#e6f5c8;color:#0b2b24;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:12px}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-180.png" alt="">
+  <h1>Foco</h1>
+  <p id="msg">Para instalar: toque em Compartilhar e depois em <b>Adicionar à Tela de Início</b>.</p>
+  <a id="go" href="https://claude.ai/artifact/RzX8hA2D6H94d65drv9LCX">Abrir o painel</a>
+</main>
+<script>
+var PAINEL = "https://claude.ai/artifact/RzX8hA2D6H94d65drv9LCX";
+var app = window.navigator.standalone === true || window.matchMedia("(display-mode: standalone)").matches;
+if (app) {
+  document.getElementById("msg").textContent = "Abrindo o painel…";
+  location.replace(PAINEL);
+}
+</script>
+</body>
+</html>
